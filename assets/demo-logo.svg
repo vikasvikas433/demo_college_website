@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="demoLogoTitle">
+  <title id="demoLogoTitle">Demo Academic Crest</title>
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#173a6e" />
+      <stop offset="100%" stop-color="#0b1d3a" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0b849" />
+      <stop offset="100%" stop-color="#c98515" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M60 8 L104 22 V58 C104 86 84 104 60 114 C36 104 16 86 16 58 V22 Z" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="4"/>
+  <!-- Inner Shield Border -->
+  <path d="M60 16 L96 28 V57 C96 80 79 96 60 105 C41 96 24 80 24 57 V28 Z" fill="none" stroke="#f0b849" stroke-width="1.5" stroke-opacity="0.55"/>
+  <!-- Open Book -->
+  <path d="M35 66 C44 62 54 64 60 69 C66 64 76 62 85 66 V84 C76 80 66 82 60 87 C54 82 44 80 35 84 Z" fill="#ffffff" fill-opacity="0.95"/>
+  <line x1="60" y1="69" x2="60" y2="87" stroke="#173a6e" stroke-width="2"/>
+  <!-- Torch / Flame Accent -->
+  <path d="M60 27 C64 33 67 38 64 44 C62 47 58 47 56 44 C53 38 56 33 60 27 Z" fill="url(#goldGrad)"/>
+  <!-- DEMO Text -->
+  <text x="60" y="59" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="14" letter-spacing="2" fill="#f0b849">DEMO</text>
+</svg>

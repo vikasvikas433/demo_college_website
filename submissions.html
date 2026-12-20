@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin dashboard for stored admission inquiries and contact messages in the Demo SQLite database.">
+  <title>Stored Submissions | Demo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/demo-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Admissions Open for Academic Year 2026–27 &bull; B.Tech, M.Tech &amp; MBA Programs</span>
+      <span>Helpdesk: <a href="mailto:admissions@demo.edu">admissions@demo.edu</a> | <a href="admissions.html#apply">Apply Now &rarr;</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <img src="assets/demo-logo.svg" alt="Demo Crest">
+        <div class="brand-text">
+          <span class="brand-name">DEMO</span>
+          <span class="brand-tagline">Institute of Technology</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="departments.html">Departments</a></li>
+        <li><a class="nav-link" href="admissions.html">Admissions</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="admissions.html#apply">Apply Online</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Stored Submissions</div>
+        <h1>Stored Form Submissions</h1>
+        <p>Admin dashboard for the Demo SQLite database: filter records, update status, export to Excel/CSV, and create backups.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="submissions-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <div id="admin-auth-card" class="form-card" style="display: none; max-width: 460px; margin: 0 auto 32px;">
+          <h3 style="margin-bottom: 6px;">Admin Sign In</h3>
+          <p style="margin-top: 0; color: var(--muted); margin-bottom: 18px;">Enter your admin username and password to access stored records.</p>
+          <form id="admin-auth-form">
+            <div class="form-group">
+              <label for="admin-username">Username</label>
+              <input type="text" id="admin-username" name="username" value="admin" required>
+            </div>
+            <div class="form-group">
+              <label for="admin-password">Password</label>
+              <input type="password" id="admin-password" name="password" required>
+            </div>
+            <button type="submit" class="btn btn-navy">Sign In</button>
+          </form>
+        </div>
+
+        <div class="admin-controls card" style="margin-bottom: 28px;">
+          <div class="admin-filter-row">
+            <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 220px;">
+              <label for="filter-search">Search Name, Email, Phone, Program, or Message</label>
+              <input type="search" id="filter-search" placeholder="Type to filter records...">
+            </div>
+            <div class="form-group" style="margin-bottom: 0; min-width: 170px;">
+              <label for="filter-status">Filter by Status</label>
+              <select id="filter-status">
+                <option value="">All Statuses</option>
+                <option value="new">New</option>
+                <option value="contacted">Contacted</option>
+                <option value="resolved">Resolved</option>
+              </select>
+            </div>
+            <div class="admin-actions">
+              <button type="button" id="refresh-submissions" class="btn btn-navy">Refresh</button>
+              <button type="button" id="backup-db-btn" class="btn btn-primary">Backup DB</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="submissions-toolbar">
+          <div>
+            <span class="section-eyebrow">Database Table 1</span>
+            <h2 style="margin-bottom: 4px;">Admission Inquiries (<span id="admissions-count">0</span>)</h2>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="admissions.html#apply" class="btn btn-primary">New Admission Inquiry</a>
+            <button type="button" id="export-admissions-btn" class="btn btn-navy">Export Admissions CSV</button>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom: 48px;">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Applicant Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Program</th>
+                <th>Qualifications</th>
+                <th>Message</th>
+                <th>Status</th>
+                <th>Submitted At (UTC)</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="admissions-tbody">
+              <tr>
+                <td colspan="10" class="empty-state">Loading admission inquiries...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="submissions-toolbar">
+          <div>
+            <span class="section-eyebrow">Database Table 2</span>
+            <h2 style="margin-bottom: 4px;">Contact Messages (<span id="contact-count">0</span>)</h2>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn-primary">New Contact Message</a>
+            <button type="button" id="export-contact-btn" class="btn btn-navy">Export Contact CSV</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Topic</th>
+                <th>Message</th>
+                <th>Status</th>
+                <th>Submitted At (UTC)</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="contact-tbody">
+              <tr>
+                <td colspan="8" class="empty-state">Loading contact messages...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/demo-logo.svg" alt="Demo Logo">
+            <span>DEMO</span>
+          </div>
+          <p>Empowering learners through engineering excellence, ethical leadership, and impactful research.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Demo</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="submissions.html">Stored Submissions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Academics</h4>
+          <ul class="footer-links">
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#aids">AI &amp; Data Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm.</a></li>
+            <li><a href="departments.html#me">Mechanical Engg.</a></li>
+            <li><a href="departments.html#pg">M.Tech &amp; MBA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus Contact</h4>
+          <ul class="footer-links">
+            <li>Demo Knowledge Campus, Academic Avenue</li>
+            <li>Phone: +91 8000 123 456</li>
+            <li>Email: info@demo.edu</li>
+            <li>Mon – Sat: 9:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Demo College of Engineering &amp; Technology. All rights reserved.</span>
+        <span>Built with semantic HTML5, CSS3, JavaScript, FastAPI &amp; SQLite.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/submissions.js" defer></script>
+</body>
+</html>

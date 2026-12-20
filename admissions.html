@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admissions 2026–27 at Demo — Process, Eligibility, Scholarships, and Application Form.">
+  <title>Admissions | Demo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/demo-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Admissions Open for Academic Year 2026–27 &bull; B.Tech, M.Tech &amp; MBA Programs</span>
+      <span>Helpdesk: <a href="mailto:admissions@demo.edu">admissions@demo.edu</a> | <a href="#apply">Apply Now &rarr;</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <img src="assets/demo-logo.svg" alt="Demo Crest">
+        <div class="brand-text">
+          <span class="brand-name">DEMO</span>
+          <span class="brand-tagline">Institute of Technology</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="departments.html">Departments</a></li>
+        <li><a class="nav-link active" href="admissions.html">Admissions</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="admissions.html#apply">Apply Online</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Admissions</div>
+        <h1>Admissions 2026–27</h1>
+        <p>Join a community of builders, researchers, and innovators at Demo. Review our 4-step admission process below.</p>
+      </div>
+    </section>
+
+    <!-- 4-Step Admission Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">How to Apply</span>
+          <h2>Simple 4-Step Admission Process</h2>
+          <p>Transparent merit-based admissions for undergraduate and postgraduate applicants.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Submit Inquiry</h3>
+            <p>Fill out the admission inquiry form below with your academic preferences and contact details.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Document Verification</h3>
+            <p>Upload or bring 10th, 12th/Diploma, or Degree marksheets along with entrance test scorecards.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Counseling &amp; Seat Allotment</h3>
+            <p>Attend academic counseling with Demo advisors to finalize your branch and scholarship eligibility.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3>Enrollment</h3>
+            <p>Confirm your seat, complete fee registration, and join the Demo Orientation Week.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eligibility & Scholarships -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Requirements</span>
+          <h2>Eligibility &amp; Scholarship Overview</h2>
+          <p>Merit scholarships up to 50% tuition fee waiver are available for top entrance rank holders.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Program</th>
+                <th>Minimum Eligibility</th>
+                <th>Accepted Entrance Exams</th>
+                <th>Merit Scholarship</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.Tech (All Branches)</td>
+                <td>10+2 with Physics, Chemistry &amp; Mathematics (Min. 50%)</td>
+                <td>State EAMCET / JEE Main / Demo Merit Test</td>
+                <td>Up to 50% Waiver</td>
+              </tr>
+              <tr>
+                <td>B.Tech (Lateral Entry)</td>
+                <td>3-Year Engineering Diploma (Min. 50%)</td>
+                <td>ECET / State Lateral Entry Rank</td>
+                <td>Up to 25% Waiver</td>
+              </tr>
+              <tr>
+                <td>M.Tech</td>
+                <td>B.E. / B.Tech in relevant discipline (Min. 55%)</td>
+                <td>GATE / State PGECET</td>
+                <td>Teaching Assistantship</td>
+              </tr>
+              <tr>
+                <td>MBA</td>
+                <td>Any Recognized Bachelor's Degree (Min. 50%)</td>
+                <td>ICET / CAT / MAT</td>
+                <td>Merit Grants Available</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application / Inquiry Form -->
+    <section id="apply" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Admission Form</span>
+          <h2>Request Admission Prospectus &amp; Counseling</h2>
+          <p>Complete this form to register your interest for the upcoming academic session at Demo.</p>
+        </div>
+
+        <div class="form-card" style="max-width: 820px; margin: 0 auto;">
+          <form id="admission-form" action="/api/admissions" method="post">
+            <div class="form-status" role="status" aria-live="polite"></div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full-name">Applicant Full Name *</label>
+                <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+              </div>
+
+              <div class="form-group">
+                <label for="program">Preferred Program *</label>
+                <select id="program" name="program" required>
+                  <option value="">-- Select a Program --</option>
+                  <option value="btech-cse">B.Tech — Computer Science &amp; Engineering</option>
+                  <option value="btech-aids">B.Tech — AI &amp; Data Science</option>
+                  <option value="btech-ece">B.Tech — Electronics &amp; Communication</option>
+                  <option value="btech-eee">B.Tech — Electrical &amp; Electronics</option>
+                  <option value="btech-me">B.Tech — Mechanical Engineering</option>
+                  <option value="mtech">M.Tech — CSE / VLSI</option>
+                  <option value="mba">MBA — Technology &amp; Analytics</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="qualifications">Academic Background / Entrance Score</label>
+                <input type="text" id="qualifications" name="qualifications" placeholder="e.g., 12th Grade 92%, JEE Main Rank">
+              </div>
+
+              <div class="form-group full">
+                <label for="message">Questions or Hostel Requirement</label>
+                <textarea id="message" name="message" placeholder="Let us know if you need hostel details, scholarship info, or a campus tour."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-navy">Submit Admission Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure HTML+CSS FAQ Accordion -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Click any question below to view details.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does Demo offer merit scholarships for incoming students?</summary>
+            <p>Yes. Demo provides merit-based tuition waivers of up to 50% for high-ranking students in state/national entrance examinations, as well as sports and need-based support.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are hostel and campus transport facilities available?</summary>
+            <p>Yes. Demo operates separate, secure residential hostels for men and women with Wi-Fi, study rooms, and hygienic dining halls, along with college buses covering major city routes.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can prospective students visit the Demo campus before applying?</summary>
+            <p>Absolutely. Guided campus tours are available Monday through Saturday between 9:30 AM and 4:00 PM. Reach out via our Contact page to schedule a visit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/demo-logo.svg" alt="Demo Logo">
+            <span>DEMO</span>
+          </div>
+          <p>Empowering learners through engineering excellence, ethical leadership, and impactful research.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Demo</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="submissions.html">Stored Submissions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Academics</h4>
+          <ul class="footer-links">
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#aids">AI &amp; Data Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm.</a></li>
+            <li><a href="departments.html#me">Mechanical Engg.</a></li>
+            <li><a href="departments.html#pg">M.Tech &amp; MBA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus Contact</h4>
+          <ul class="footer-links">
+            <li>Demo Knowledge Campus, Academic Avenue</li>
+            <li>Phone: +91 8000 123 456</li>
+            <li>Email: info@demo.edu</li>
+            <li>Mon – Sat: 9:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Demo College of Engineering &amp; Technology. All rights reserved.</span>
+        <span>Built purely with semantic HTML5 &amp; CSS3.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/forms.js" defer></script>
+</body>
+</html>

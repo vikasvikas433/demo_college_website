@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Demo — Campus Address, Phone Directory, Office Hours, and Inquiry Form.">
+  <title>Contact Us | Demo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/demo-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Admissions Open for Academic Year 2026–27 &bull; B.Tech, M.Tech &amp; MBA Programs</span>
+      <span>Helpdesk: <a href="mailto:admissions@demo.edu">admissions@demo.edu</a> | <a href="admissions.html">Apply Now &rarr;</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <img src="assets/demo-logo.svg" alt="Demo Crest">
+        <div class="brand-text">
+          <span class="brand-name">DEMO</span>
+          <span class="brand-tagline">Institute of Technology</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="departments.html">Departments</a></li>
+        <li><a class="nav-link" href="admissions.html">Admissions</a></li>
+        <li><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="admissions.html#apply">Apply Online</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact Us</div>
+        <h1>Contact Demo</h1>
+        <p>Reach out to our admissions counselors, administrative office, or placement cell.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid" style="align-items: start;">
+        <div>
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="serif-heading">Campus Directory &amp; Office Hours</h2>
+          <p>We welcome inquiries from prospective students, parents, recruiters, and research collaborators.</p>
+
+          <div class="grid-2" style="margin-top: 24px;">
+            <div class="card">
+              <h3>Main Campus</h3>
+              <p>Demo Knowledge Campus,<br>Academic Avenue, Sector 4,<br>Pin Code: 515001</p>
+            </div>
+
+            <div class="card">
+              <h3>Admissions Cell</h3>
+              <p>Phone: +91 8000 123 456<br>Email: admissions@demo.edu<br>Mon – Sat: 9:00 AM – 5:00 PM</p>
+            </div>
+
+            <div class="card">
+              <h3>Placements &amp; Corporate</h3>
+              <p>Phone: +91 8000 123 490<br>Email: placements@demo.edu</p>
+            </div>
+
+            <div class="card">
+              <h3>General Administration</h3>
+              <p>Phone: +91 8000 123 400<br>Email: info@demo.edu</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin-bottom: 6px;">Send Us a Message</h3>
+          <p style="margin-top: 0; color: var(--text-muted); margin-bottom: 22px;">Our team responds within one working day.</p>
+
+          <form id="contact-form" action="/api/contact" method="post">
+            <div class="form-status" role="status" aria-live="polite"></div>
+            <div class="form-group">
+              <label for="contact-name">Your Name *</label>
+              <input type="text" id="contact-name" name="name" placeholder="Full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address *</label>
+              <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-topic">Department / Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="admissions">Admissions Inquiry</option>
+                <option value="academics">Academic Departments</option>
+                <option value="placements">Campus Placements</option>
+                <option value="campus-tour">Schedule a Campus Visit</option>
+                <option value="other">General Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-navy">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/demo-logo.svg" alt="Demo Logo">
+            <span>DEMO</span>
+          </div>
+          <p>Empowering learners through engineering excellence, ethical leadership, and impactful research.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Demo</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="submissions.html">Stored Submissions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Academics</h4>
+          <ul class="footer-links">
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#aids">AI &amp; Data Science</a></li>
+            <li><a href="departments.html#ece">Electronics &amp; Comm.</a></li>
+            <li><a href="departments.html#me">Mechanical Engg.</a></li>
+            <li><a href="departments.html#pg">M.Tech &amp; MBA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus Contact</h4>
+          <ul class="footer-links">
+            <li>Demo Knowledge Campus, Academic Avenue</li>
+            <li>Phone: +91 8000 123 456</li>
+            <li>Email: info@demo.edu</li>
+            <li>Mon – Sat: 9:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Demo College of Engineering &amp; Technology. All rights reserved.</span>
+        <span>Built purely with semantic HTML5 &amp; CSS3.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/forms.js" defer></script>
+</body>
+</html>

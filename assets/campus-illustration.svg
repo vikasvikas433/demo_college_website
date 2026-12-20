@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="campusTitle">
+  <title id="campusTitle">Demo Main Academic Campus Illustration</title>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14325c" />
+      <stop offset="100%" stop-color="#224f8c" />
+    </linearGradient>
+    <linearGradient id="buildingFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafd" />
+      <stop offset="100%" stop-color="#dfe7f2" />
+    </linearGradient>
+    <linearGradient id="lawn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c7a5b" />
+      <stop offset="100%" stop-color="#1b543d" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="640" height="330" rx="16" fill="url(#sky)" />
+  <!-- Decorative Sun / Moon Glow -->
+  <circle cx="520" cy="82" r="34" fill="#f0b849" fill-opacity="0.22" />
+  <circle cx="520" cy="82" r="22" fill="#f0b849" fill-opacity="0.85" />
+  <!-- Soft Clouds -->
+  <rect x="70" y="64" width="90" height="22" rx="11" fill="#ffffff" fill-opacity="0.14" />
+  <rect x="105" y="54" width="54" height="20" rx="10" fill="#ffffff" fill-opacity="0.14" />
+  <rect x="340" y="96" width="110" height="20" rx="10" fill="#ffffff" fill-opacity="0.12" />
+
+  <!-- Ground & Lawn -->
+  <rect y="310" width="640" height="110" rx="0" fill="url(#lawn)" />
+  <!-- Walkway -->
+  <polygon points="270,310 370,310 430,420 210,420" fill="#cfd8e3" />
+  <polygon points="285,310 355,310 398,420 242,420" fill="#e6ecf4" />
+
+  <!-- Left Wing -->
+  <rect x="76" y="188" width="144" height="122" fill="#d3deec" />
+  <rect x="70" y="180" width="150" height="10" fill="#d99b26" />
+  <!-- Left Wing Windows -->
+  <g fill="#1d4477">
+    <rect x="94" y="206" width="24" height="28" rx="3" />
+    <rect x="134" y="206" width="24" height="28" rx="3" />
+    <rect x="174" y="206" width="24" height="28" rx="3" />
+    <rect x="94" y="250" width="24" height="28" rx="3" />
+    <rect x="134" y="250" width="24" height="28" rx="3" />
+    <rect x="174" y="250" width="24" height="28" rx="3" />
+  </g>
+
+  <!-- Right Wing -->
+  <rect x="420" y="188" width="144" height="122" fill="#d3deec" />
+  <rect x="420" y="180" width="150" height="10" fill="#d99b26" />
+  <!-- Right Wing Windows -->
+  <g fill="#1d4477">
+    <rect x="442" y="206" width="24" height="28" rx="3" />
+    <rect x="482" y="206" width="24" height="28" rx="3" />
+    <rect x="522" y="206" width="24" height="28" rx="3" />
+    <rect x="442" y="250" width="24" height="28" rx="3" />
+    <rect x="482" y="250" width="24" height="28" rx="3" />
+    <rect x="522" y="250" width="24" height="28" rx="3" />
+  </g>
+
+  <!-- Central Academic Block -->
+  <rect x="210" y="138" width="220" height="172" fill="url(#buildingFront)" />
+  <!-- Pediment / Roof -->
+  <polygon points="196,138 320,86 444,138" fill="#0f2547" stroke="#d99b26" stroke-width="4" />
+  <!-- Clock / Emblem Circle in Pediment -->
+  <circle cx="320" cy="116" r="14" fill="#d99b26" />
+  <circle cx="320" cy="116" r="10" fill="#ffffff" />
+  <line x1="320" y1="116" x2="320" y2="109" stroke="#0f2547" stroke-width="2" />
+  <line x1="320" y1="116" x2="325" y2="119" stroke="#0f2547" stroke-width="2" />
+
+  <!-- Banner Sign -->
+  <rect x="262" y="148" width="116" height="26" rx="4" fill="#0f2547" />
+  <text x="320" y="166" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="15" letter-spacing="3" fill="#f0b849">DEMO</text>
+
+  <!-- Classical Pillars -->
+  <g fill="#ffffff" stroke="#c5d2e4" stroke-width="1.5">
+    <rect x="228" y="186" width="16" height="124" />
+    <rect x="268" y="186" width="16" height="124" />
+    <rect x="356" y="186" width="16" height="124" />
+    <rect x="396" y="186" width="16" height="124" />
+  </g>
+
+  <!-- Main Entrance Arch -->
+  <rect x="296" y="236" width="48" height="74" rx="24" fill="#0f2547" />
+  <rect x="302" y="246" width="16" height="64" fill="#1d4477" />
+  <rect x="322" y="246" width="16" height="64" fill="#1d4477" />
+  <!-- Steps -->
+  <rect x="278" y="302" width="84" height="8" fill="#b9c7da" />
+  <rect x="268" y="310" width="104" height="8" fill="#a2b3ca" />
+
+  <!-- Trees -->
+  <g>
+    <rect x="44" y="274" width="10" height="38" fill="#5c3d28" />
+    <circle cx="49" cy="260" r="24" fill="#2e8b57" />
+    <circle cx="36" cy="268" r="16" fill="#236b43" />
+    <circle cx="62" cy="268" r="16" fill="#379e65" />
+
+    <rect x="586" y="274" width="10" height="38" fill="#5c3d28" />
+    <circle cx="591" cy="260" r="24" fill="#2e8b57" />
+    <circle cx="578" cy="268" r="16" fill="#379e65" />
+    <circle cx="604" cy="268" r="16" fill="#236b43" />
+  </g>
+</svg>
